@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notice Board | Academia International College</title>
+    <meta name="description" content="Official notices for students of Academia International College, Gwarko, Lalitpur." />
+    <meta name="author" content="Pratiksha Bhusal" />
+    <meta name="theme-color" content="#0d6efd" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <script>
+      // Use the bundled /logo.png; if it is missing, fall back to the college-hosted logo.
+      (function () {
+        var remote = "https://www.academiacollege.edu.np/img/Logo/academiacollege_logo.png";
+        var t = new Image();
+        t.onerror = function () {
+          document.querySelectorAll('link[rel="icon"],link[rel="apple-touch-icon"]').forEach(function (l) { l.href = remote; });
+        };
+        t.src = "/logo.png";
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
